@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <MxuiVersion Condition="'$(MxuiVersion)' == ''">1.0.0-rc.1</MxuiVersion>
+    <MxuiSourceRoot Condition="'$(MxuiSourceRoot)' == ''">$(MXUI_SOURCE_ROOT)</MxuiSourceRoot>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <Version>0.1.0-preview.7</Version>
+  </PropertyGroup>
+  <!-- 输出：binary\<项目名>\…；中间产物：.vs\obj\<项目名>\…（与 mxui-compositions 相同的布局）。 -->
+  <PropertyGroup>
+    <RepoRoot>$(MSBuildThisFileDirectory)</RepoRoot>
+    <BaseOutputPath>$(RepoRoot)binary\$(MSBuildProjectName)\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(RepoRoot).vs\obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <MxuiOutputRoot>$(RepoRoot)binary\$(MSBuildProjectName)\</MxuiOutputRoot>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin\**;obj\**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>

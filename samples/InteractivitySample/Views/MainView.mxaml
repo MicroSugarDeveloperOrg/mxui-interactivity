@@ -1,0 +1,30 @@
+<DrawingUserControl xmlns="http://www.microsugar.com/mxui"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:i="using:MicroSugar.Mxui.Interactivity"
+ xmlns:dd="using:MicroSugar.Mxui.Interactivity.Dragging"
+ xmlns:vm="using:InteractivitySample.ViewModels"
+ x:Class="InteractivitySample.Views.MainView" x:DataType="vm:MainViewModel">
+  <DrawingStack Spacing="16" Margin="24" i:EventCommands.Loaded="{Binding LoadedCommand}">
+    <DrawingTextBlock Text="Mxui interactivity" FontSize="28" />
+    <DrawingTextBlock Text="{Binding Platform}" />
+    <DrawingTextBlock Text="{Binding LoadedText}" />
+    <DrawingTextBox x:Name="Input" Text="Type here"
+      i:EventCommands.TextChanged="{Binding TextChangedCommand}"
+      i:EventCommands.Parameter="{Binding Text, ElementName=Input}" />
+    <DrawingTextBlock Text="{Binding EchoText}" />
+    <DrawingTextBlock Text="Drag the steps to reorder them (hold first on touch). Prime stays first and End stays last." />
+    <DrawingListBox x:Name="StepList" ItemsSource="{Binding Steps}" Height="72" Width="640" HorizontalAlignment="Left"
+      dd:ItemDragDrop.IsDragSource="True" dd:ItemDragDrop.IsDropTarget="True"
+      dd:ItemDragDrop.UseDefaultDragAdorner="True" dd:ItemDragDrop.DropHandler="{Binding StepDrop}">
+      <DrawingListBox.ItemsPanel>
+        <ItemsPanelTemplate><DrawingVirtualizingStackPanel Orientation="Horizontal" /></ItemsPanelTemplate>
+      </DrawingListBox.ItemsPanel>
+      <DrawingListBox.ItemTemplate>
+        <DataTemplate x:DataType="vm:StepViewModel">
+          <DrawingBorder Width="110" Height="44" Padding="8"><DrawingTextBlock Text="{Binding Name}" /></DrawingBorder>
+        </DataTemplate>
+      </DrawingListBox.ItemTemplate>
+    </DrawingListBox>
+    <DrawingTextBlock Text="{Binding OrderText}" />
+  </DrawingStack>
+</DrawingUserControl>

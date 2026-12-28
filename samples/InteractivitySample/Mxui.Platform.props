@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <MxuiRenderMode Condition="'$(MxuiRenderMode)' == ''">Software</MxuiRenderMode>
+    <MxuiEnableVulkan>false</MxuiEnableVulkan>
+  </PropertyGroup>
+</Project>

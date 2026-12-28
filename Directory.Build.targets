@@ -1,0 +1,18 @@
+<Project>
+  <!-- Mxui.Sdk maps its own host and compiler references in source mode.
+       This maps the compatibility projects' direct package dependencies. -->
+  <ItemGroup Condition="'$(MxuiSourceRoot)' != ''">
+    <_MxuiSourceReference Include="@(PackageReference)" />
+    <_MxuiSourceReference Update="Mxui.Core" ProjectPath="Core/Core/Core.csproj" />
+    <_MxuiSourceReference Update="Mxui.Controls" ProjectPath="Core/Controls/Controls.csproj" />
+    <_MxuiSourceReference Update="Mxui.DrawControls" ProjectPath="Core/DrawControls/DrawControls.csproj" />
+    <_MxuiSourceReference Update="Mxui.DrawControls.Styles" ProjectPath="Core/DrawControls.Styles/DrawControls.Styles.csproj" />
+    <_MxuiMappedReference Include="@(_MxuiSourceReference-&gt;HasMetadata('ProjectPath'))" />
+    <PackageReference Remove="@(_MxuiMappedReference)" />
+    <ProjectReference Include="@(_MxuiMappedReference-&gt;'$(MxuiSourceRoot)/Source/%(ProjectPath)')" />
+  </ItemGroup>
+  <Target Name="ValidateMxuiSourceReferences" BeforeTargets="CollectPackageReferences;PrepareForBuild" Condition="'$(MxuiSourceRoot)' != ''">
+    <Error Condition="!Exists('$(MxuiSourceRoot)/Source/Core/Core/Core.csproj')" Text="MxuiSourceRoot must point to an Mxui source checkout: $(MxuiSourceRoot)" />
+    <Error Condition="$([System.String]::Copy('%(PackageReference.Identity)').StartsWith('Mxui.'))" Text="No Mxui source project is mapped for %(PackageReference.Identity)." />
+  </Target>
+</Project>

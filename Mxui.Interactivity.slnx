@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MicroSugar.Mxui.Interactivity/MicroSugar.Mxui.Interactivity.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MicroSugar.Mxui.Interactivity.Tests/MicroSugar.Mxui.Interactivity.Tests.csproj" />
+    <Project Path="tests/Interactivity.Window.Tests/Interactivity.Window.Tests.csproj" />
+    <Project Path="tests/Interactivity.AotSmoke/Interactivity.AotSmoke.csproj" />
+  </Folder>
+</Solution>

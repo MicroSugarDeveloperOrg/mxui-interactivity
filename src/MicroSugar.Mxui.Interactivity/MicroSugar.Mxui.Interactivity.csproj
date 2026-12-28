@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>MicroSugar.Mxui.Interactivity</RootNamespace>
+    <!-- The published preview.3 surface predates the Tunnel overload. -->
+    <DefineConstants Condition="'$(MxuiSourceRoot)' == '' and '$(MxuiVersion)' == '0.1.0-preview.3'">$(DefineConstants);MXUI_PREVIEW3</DefineConstants>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <AssemblyName>Mxui.Interactivity</AssemblyName>
+    <PackageId>Mxui.Interactivity</PackageId>
+    <Description>AOT-safe triggers, actions and behaviors for mxui elements (Microsoft.Xaml.Behaviors-shaped).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Mxui.Core" />
+    <PackageReference Include="Mxui.DrawControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="MicroSugar.Mxui.Interactivity.Tests" />
+  </ItemGroup>
+</Project>

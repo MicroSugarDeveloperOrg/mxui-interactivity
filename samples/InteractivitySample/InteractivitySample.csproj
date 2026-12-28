@@ -1,0 +1,21 @@
+<Project Sdk="Mxui.Sdk/1.0.0-rc.1">
+	<PropertyGroup>
+		<RootNamespace>InteractivitySample</RootNamespace>
+		<ApplicationId>com.microsugar.interactivitysample</ApplicationId>
+		<MxuiEnableHotReload Condition="'$(Configuration)' == 'Debug' and '$(PublishAot)' != 'true' and '$(RunAOTCompilation)' != 'true'">true</MxuiEnableHotReload>
+		<!-- The Mxui SDK supplies explicit package versions from the repository default. -->
+		<ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+		<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+	</PropertyGroup>
+
+	<!-- Shared code must compile on every platform: drop the WinForms host's global usings (DialogResult, Point…). -->
+	<ItemGroup>
+		<Using Remove="System.Drawing" />
+		<Using Remove="System.Windows.Forms" />
+	</ItemGroup>
+
+	<!-- Triggers, actions and behaviors are platform independent: one reference for every platform. -->
+	<ItemGroup>
+		<ProjectReference Include="..\..\src\MicroSugar.Mxui.Interactivity\MicroSugar.Mxui.Interactivity.csproj" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+<Project>
+  <ItemGroup>
+    <PackageVersion Include="Mxui.Controls" Version="$(MxuiVersion)" />
+    <PackageVersion Include="Mxui.Core" Version="$(MxuiVersion)" />
+    <PackageVersion Include="Mxui.DrawControls" Version="$(MxuiVersion)" />
+    <PackageVersion Include="Mxui.DrawControls.Styles" Version="$(MxuiVersion)" />
+    <PackageVersion Include="MSTest.TestAdapter" Version="4.5.1" />
+    <PackageVersion Include="MSTest.TestFramework" Version="4.5.1" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,149 @@
+<Solution>
+  <Configurations>
+    <Platform Name="WinForms" />
+    <Platform Name="WinUI" />
+    <Platform Name="GTK3" />
+    <Platform Name="GTK4" />
+    <Platform Name="Android" />
+    <Platform Name="iOS" />
+    <Platform Name="macOS" />
+    <Platform Name="Wasm" />
+    <Platform Name="WinForms-x64" />
+    <Platform Name="WinForms-x86" />
+    <Platform Name="WinForms-ARM64" />
+    <Platform Name="WinUI-x64" />
+    <Platform Name="WinUI-x86" />
+    <Platform Name="WinUI-ARM64" />
+    <Platform Name="WinForms-Software" />
+    <Platform Name="WinUI-Software" />
+    <Platform Name="GTK3-Software" />
+    <Platform Name="GTK4-Software" />
+    <Platform Name="Android-Software" />
+    <Platform Name="iOS-Software" />
+    <Platform Name="macOS-Software" />
+    <Platform Name="Wasm-Software" />
+    <Platform Name="WinForms-x64-Software" />
+    <Platform Name="WinForms-x86-Software" />
+    <Platform Name="WinForms-ARM64-Software" />
+    <Platform Name="WinUI-x64-Software" />
+    <Platform Name="WinUI-x86-Software" />
+    <Platform Name="WinUI-ARM64-Software" />
+    <Platform Name="WinForms-NativeGpu" />
+    <Platform Name="WinUI-NativeGpu" />
+    <Platform Name="GTK3-NativeGpu" />
+    <Platform Name="GTK4-NativeGpu" />
+    <Platform Name="Android-NativeGpu" />
+    <Platform Name="iOS-NativeGpu" />
+    <Platform Name="macOS-NativeGpu" />
+    <Platform Name="Wasm-NativeGpu" />
+    <Platform Name="WinForms-x64-NativeGpu" />
+    <Platform Name="WinForms-x86-NativeGpu" />
+    <Platform Name="WinForms-ARM64-NativeGpu" />
+    <Platform Name="WinUI-x64-NativeGpu" />
+    <Platform Name="WinUI-x86-NativeGpu" />
+    <Platform Name="WinUI-ARM64-NativeGpu" />
+    <Platform Name="WinForms-SkiaSoftware" />
+    <Platform Name="WinUI-SkiaSoftware" />
+    <Platform Name="GTK3-SkiaSoftware" />
+    <Platform Name="GTK4-SkiaSoftware" />
+    <Platform Name="Android-SkiaSoftware" />
+    <Platform Name="iOS-SkiaSoftware" />
+    <Platform Name="macOS-SkiaSoftware" />
+    <Platform Name="WinForms-x64-SkiaSoftware" />
+    <Platform Name="WinForms-x86-SkiaSoftware" />
+    <Platform Name="WinForms-ARM64-SkiaSoftware" />
+    <Platform Name="WinUI-x64-SkiaSoftware" />
+    <Platform Name="WinUI-x86-SkiaSoftware" />
+    <Platform Name="WinUI-ARM64-SkiaSoftware" />
+    <Platform Name="WinForms-SkiaGpu" />
+    <Platform Name="WinUI-SkiaGpu" />
+    <Platform Name="GTK3-SkiaGpu" />
+    <Platform Name="GTK4-SkiaGpu" />
+    <Platform Name="Android-SkiaGpu" />
+    <Platform Name="iOS-SkiaGpu" />
+    <Platform Name="macOS-SkiaGpu" />
+    <Platform Name="Wasm-SkiaGpu" />
+    <Platform Name="WinForms-x64-SkiaGpu" />
+    <Platform Name="WinForms-x86-SkiaGpu" />
+    <Platform Name="WinForms-ARM64-SkiaGpu" />
+    <Platform Name="WinUI-x64-SkiaGpu" />
+    <Platform Name="WinUI-x86-SkiaGpu" />
+    <Platform Name="WinUI-ARM64-SkiaGpu" />
+  </Configurations>
+  <Project Path="InteractivitySample.csproj">
+    <Deploy Solution="*|Android" />
+    <Deploy Solution="*|Android-Software" />
+    <Deploy Solution="*|Android-NativeGpu" />
+    <Deploy Solution="*|Android-SkiaSoftware" />
+    <Deploy Solution="*|Android-SkiaGpu" />
+    <Platform Solution="*|WinForms" Project="WinForms" />
+    <Platform Solution="*|WinUI" Project="WinUI" />
+    <Platform Solution="*|GTK3" Project="GTK3" />
+    <Platform Solution="*|GTK4" Project="GTK4" />
+    <Platform Solution="*|Android" Project="Android" />
+    <Platform Solution="*|iOS" Project="iOS" />
+    <Platform Solution="*|macOS" Project="macOS" />
+    <Platform Solution="*|Wasm" Project="Wasm" />
+    <Platform Solution="*|WinForms-x64" Project="WinForms-x64" />
+    <Platform Solution="*|WinForms-x86" Project="WinForms-x86" />
+    <Platform Solution="*|WinForms-ARM64" Project="WinForms-ARM64" />
+    <Platform Solution="*|WinUI-x64" Project="WinUI-x64" />
+    <Platform Solution="*|WinUI-x86" Project="WinUI-x86" />
+    <Platform Solution="*|WinUI-ARM64" Project="WinUI-ARM64" />
+    <Platform Solution="*|WinForms-Software" Project="WinForms-Software" />
+    <Platform Solution="*|WinUI-Software" Project="WinUI-Software" />
+    <Platform Solution="*|GTK3-Software" Project="GTK3-Software" />
+    <Platform Solution="*|GTK4-Software" Project="GTK4-Software" />
+    <Platform Solution="*|Android-Software" Project="Android-Software" />
+    <Platform Solution="*|iOS-Software" Project="iOS-Software" />
+    <Platform Solution="*|macOS-Software" Project="macOS-Software" />
+    <Platform Solution="*|Wasm-Software" Project="Wasm-Software" />
+    <Platform Solution="*|WinForms-x64-Software" Project="WinForms-x64-Software" />
+    <Platform Solution="*|WinForms-x86-Software" Project="WinForms-x86-Software" />
+    <Platform Solution="*|WinForms-ARM64-Software" Project="WinForms-ARM64-Software" />
+    <Platform Solution="*|WinUI-x64-Software" Project="WinUI-x64-Software" />
+    <Platform Solution="*|WinUI-x86-Software" Project="WinUI-x86-Software" />
+    <Platform Solution="*|WinUI-ARM64-Software" Project="WinUI-ARM64-Software" />
+    <Platform Solution="*|WinForms-NativeGpu" Project="WinForms-NativeGpu" />
+    <Platform Solution="*|WinUI-NativeGpu" Project="WinUI-NativeGpu" />
+    <Platform Solution="*|GTK3-NativeGpu" Project="GTK3-NativeGpu" />
+    <Platform Solution="*|GTK4-NativeGpu" Project="GTK4-NativeGpu" />
+    <Platform Solution="*|Android-NativeGpu" Project="Android-NativeGpu" />
+    <Platform Solution="*|iOS-NativeGpu" Project="iOS-NativeGpu" />
+    <Platform Solution="*|macOS-NativeGpu" Project="macOS-NativeGpu" />
+    <Platform Solution="*|Wasm-NativeGpu" Project="Wasm-NativeGpu" />
+    <Platform Solution="*|WinForms-x64-NativeGpu" Project="WinForms-x64-NativeGpu" />
+    <Platform Solution="*|WinForms-x86-NativeGpu" Project="WinForms-x86-NativeGpu" />
+    <Platform Solution="*|WinForms-ARM64-NativeGpu" Project="WinForms-ARM64-NativeGpu" />
+    <Platform Solution="*|WinUI-x64-NativeGpu" Project="WinUI-x64-NativeGpu" />
+    <Platform Solution="*|WinUI-x86-NativeGpu" Project="WinUI-x86-NativeGpu" />
+    <Platform Solution="*|WinUI-ARM64-NativeGpu" Project="WinUI-ARM64-NativeGpu" />
+    <Platform Solution="*|WinForms-SkiaSoftware" Project="WinForms-SkiaSoftware" />
+    <Platform Solution="*|WinUI-SkiaSoftware" Project="WinUI-SkiaSoftware" />
+    <Platform Solution="*|GTK3-SkiaSoftware" Project="GTK3-SkiaSoftware" />
+    <Platform Solution="*|GTK4-SkiaSoftware" Project="GTK4-SkiaSoftware" />
+    <Platform Solution="*|Android-SkiaSoftware" Project="Android-SkiaSoftware" />
+    <Platform Solution="*|iOS-SkiaSoftware" Project="iOS-SkiaSoftware" />
+    <Platform Solution="*|macOS-SkiaSoftware" Project="macOS-SkiaSoftware" />
+    <Platform Solution="*|WinForms-x64-SkiaSoftware" Project="WinForms-x64-SkiaSoftware" />
+    <Platform Solution="*|WinForms-x86-SkiaSoftware" Project="WinForms-x86-SkiaSoftware" />
+    <Platform Solution="*|WinForms-ARM64-SkiaSoftware" Project="WinForms-ARM64-SkiaSoftware" />
+    <Platform Solution="*|WinUI-x64-SkiaSoftware" Project="WinUI-x64-SkiaSoftware" />
+    <Platform Solution="*|WinUI-x86-SkiaSoftware" Project="WinUI-x86-SkiaSoftware" />
+    <Platform Solution="*|WinUI-ARM64-SkiaSoftware" Project="WinUI-ARM64-SkiaSoftware" />
+    <Platform Solution="*|WinForms-SkiaGpu" Project="WinForms-SkiaGpu" />
+    <Platform Solution="*|WinUI-SkiaGpu" Project="WinUI-SkiaGpu" />
+    <Platform Solution="*|GTK3-SkiaGpu" Project="GTK3-SkiaGpu" />
+    <Platform Solution="*|GTK4-SkiaGpu" Project="GTK4-SkiaGpu" />
+    <Platform Solution="*|Android-SkiaGpu" Project="Android-SkiaGpu" />
+    <Platform Solution="*|iOS-SkiaGpu" Project="iOS-SkiaGpu" />
+    <Platform Solution="*|macOS-SkiaGpu" Project="macOS-SkiaGpu" />
+    <Platform Solution="*|Wasm-SkiaGpu" Project="Wasm-SkiaGpu" />
+    <Platform Solution="*|WinForms-x64-SkiaGpu" Project="WinForms-x64-SkiaGpu" />
+    <Platform Solution="*|WinForms-x86-SkiaGpu" Project="WinForms-x86-SkiaGpu" />
+    <Platform Solution="*|WinForms-ARM64-SkiaGpu" Project="WinForms-ARM64-SkiaGpu" />
+    <Platform Solution="*|WinUI-x64-SkiaGpu" Project="WinUI-x64-SkiaGpu" />
+    <Platform Solution="*|WinUI-x86-SkiaGpu" Project="WinUI-x86-SkiaGpu" />
+    <Platform Solution="*|WinUI-ARM64-SkiaGpu" Project="WinUI-ARM64-SkiaGpu" />
+  </Project>
+</Solution>
