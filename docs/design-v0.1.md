@@ -7,7 +7,7 @@
 ## 约束
 
 - **NativeAOT / 完全裁剪**：不用反射找事件（`EventName`）、不按名字找属性。事件名经 `InteractivityEvents` 类型化注册表解析；`ChangePropertyAction.Property` 是 `BindableProperty`。
-- **只依赖 mxui 公开 API**（NuGet 1.0.0-rc.1）。包 ID 与程序集名均为 `Mxui.Interactivity`，C# 和 mxaml 命名空间沿用 `MicroSugar.Mxui.Interactivity`。
+- **只依赖 mxui 公开 API**（NuGet，与本库同版本）。包 ID 与程序集名均为 `Mxui.Interactivity`，C# 和 mxaml 命名空间沿用 `MicroSugar.Mxui.Interactivity`。
 
 ## 对象模型
 

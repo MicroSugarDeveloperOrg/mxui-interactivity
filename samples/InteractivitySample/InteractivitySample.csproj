@@ -1,4 +1,4 @@
-<Project Sdk="Mxui.Sdk/1.0.0-rc.1">
+<Project Sdk="Mxui.Sdk/1.0.0-rc.3">
 	<PropertyGroup>
 		<RootNamespace>InteractivitySample</RootNamespace>
 		<ApplicationId>com.microsugar.interactivitysample</ApplicationId>

@@ -3,7 +3,7 @@
 给 mxui 补一层与 **Microsoft.Xaml.Behaviors（`i:Interaction`）** 同形的交互库：Trigger、Action、Behavior。
 WPF 应用迁到 Mxui 时，`EventTrigger` + `InvokeCommandAction` 一类写法能原样或近似保留。
 
-- NuGet 包 `Mxui.Interactivity` 的当前项目版本为 `0.1.0-preview.7`，默认依赖 `Mxui.Core` 和 `Mxui.DrawControls` 的 `1.0.0-rc.1`。
+- NuGet 包 `Mxui.Interactivity` 从 `1.0.0-rc.3` 起与 Mxui 用同一个版本号，请选相同的版本。依赖 `Mxui.Core` 和 `Mxui.DrawControls`。
 - 全部可裁剪 / NativeAOT（`IsAotCompatible=true`，警告当错误）：**不用反射**。`EventName` 经类型化注册表解析，`ChangePropertyAction` 用 `BindableProperty` 而不是属性名。
 - 命名空间：`MicroSugar.Mxui.Interactivity`；类型名沿用 Microsoft.Xaml.Behaviors。
 
@@ -109,7 +109,7 @@ dotnet build samples/InteractivitySample -p:MxuiPlatform=WinForms -c Release
 
 ## 基座依赖
 
-- **日常开发**：直接构建和测试，默认从 NuGet 还原 `Directory.Build.props` 中登记的 Mxui 基座版本。兼容库自身版本独立管理。
+- **日常开发**：直接构建和测试，默认从 NuGet 还原 `Directory.Build.props` 中登记的 Mxui 基座版本。本库与 Mxui 用同一个版本号，每次发布一起更新。
 - **验证基座源码**：运行 `pwsh ./scripts/test-mxui-source.ps1 -MxuiSourceRoot <基座检出> -Platform WinForms`。也可在单条 `dotnet build` 或 `dotnet test` 中传 `-p:MxuiSourceRoot=<基座检出>`，或设置 `MXUI_SOURCE_ROOT`。只在显式指定路径时切换源码。示例的样式编译由 Mxui SDK 调用同一检出的编译器。
 - **发布构建**：在包模式下从封存的 NuGet Feed 还原，用 `dotnet pack <项目> -c Release -p:Version=<兼容库版本> -p:MxuiVersion=<发行清单基座版本> -p:RestoreSources=<封存Feed>`。按发行清单传入精确版本，打包后核对 `.nuspec` 中的 Mxui 依赖，无需改项目文件。
 
