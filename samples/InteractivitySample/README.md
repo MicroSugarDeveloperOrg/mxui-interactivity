@@ -1,6 +1,6 @@
 # InteractivitySample
 
-This application uses `Mxui.Sdk/1.0.0-rc.4`. Configure a NuGet source containing
+This application uses `Mxui.Sdk/1.0.0-rc.5`. Configure a NuGet source containing
 that SDK and the `Mxui.*` runtime packages before building. For a framework
 checkout, keep the SDK source configured and pass
 `-p:MxuiSourceRoot=/absolute/path/to/mxui` to use its runtime project references.
