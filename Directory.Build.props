@@ -1,13 +1,13 @@
 <Project>
   <PropertyGroup>
-    <MxuiVersion Condition="'$(MxuiVersion)' == ''">1.0.0-rc.5</MxuiVersion>
+    <MxuiVersion Condition="'$(MxuiVersion)' == ''">1.0.0-rc.6</MxuiVersion>
     <MxuiSourceRoot Condition="'$(MxuiSourceRoot)' == ''">$(MXUI_SOURCE_ROOT)</MxuiSourceRoot>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <Version>1.0.0-rc.5</Version>
+    <Version>1.0.0-rc.6</Version>
   </PropertyGroup>
   <!-- 输出：binary\<项目名>\…；中间产物：.vs\obj\<项目名>\…（与 mxui-compositions 相同的布局）。 -->
   <PropertyGroup>
